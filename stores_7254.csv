@@ -1,0 +1,51 @@
+store_id,store_name,country,state,region,market,store_type,opened_year
+STR001,Retail Store 001,Romania,Hunedoara,EMEA,EMEA,Standard,2001
+STR002,Retail Store 002,Nigeria,Sokoto,Africa,Africa,Standard,2021
+STR003,Retail Store 003,United States,Missouri,Central,us,Standard,2016
+STR004,Retail Store 004,MEXICO,México,North,latam,Standard,2008
+STR005,Retail Store 005,Chad,Mandoul,Africa,Africa,Flagship,2012
+STR006,Retail Store 006, Spain ,Madrid,South,EU,Standard,2000
+STR007,Retail Store 007,Ghana,Ashanti,,AFRICA,Standard,2008
+STR008,Retail Store 008,Russia,Dagestan, EMEA ,EMEA,Standard,2011
+STR009,Retail Store 009,Egypt,Bani Suwayf,Africa,Africa,Standard,2002
+STR010,Retail Store 010,Zambia,Central,Africa,Africa,Standard,2014
+STR011,Retail Store 011,Mexico,puebla,North,LATAM,Standard,2016
+STR012,Retail Store 012,Netherlands,North Holland,Central, EU ,Standard,2012
+STR013,Retail Store 013,PANAMA,Panama,Central,LATAM,Standard,2010
+STR014,Retail Store 014,China,Jilin,North Asia,APAC,Standard,2016
+STR015, RETAIL STORE 015 ,Kenya,Nairobi,Africa,Africa,Flagship,2008
+STR016,Retail Store 016,Ghana,Ashanti,africa,Africa,Standard,2009
+STR017,Retail Store 017,FRANCE,Burgundy,Central,EU,Standard,2019
+STR018,Retail Store 018,Lesotho,Maseru,Africa,Africa,Flagship,1890
+STR019,Retail Store 019,Indonesia,Kalimantan Timur,Southeast Asia,APAC,Flagship,2010
+STR020,Retail Store 020,venezuela,Zulia,South,LATAM,Standard,2004
+STR021,retail store 021,spain,Cantabria,South,EU,Standard,2000
+STR022,Retail Store 022,India,Andhra Pradesh,Central Asia,APAC,Standard,2001
+STR023,Retail Store 023,France,Provence-Alpes-Côte d'Azur,Central,eu,Flagship,2008
+STR024,Retail Store 024,Romania,Galati,EMEA,EMEA,Standard,1890
+STR025,Retail Store 025,Guinea-Bissau,Bissau,Africa,Africa,Standard,2005
+STR026,Retail Store 026,Poland,Greater Poland,EMEA,emea,Outlet,2011
+STR027,Retail Store 027,Benin,Donga,Africa,Africa,Outlet,2015
+STR028,Retail Store 028,Iran,Fars,EMEA, EMEA ,Standard,2015
+STR029,Retail Store 029,MEXICO,Colima,,LATAM,Standard,2018
+STR030,Retail Store 030,Cameroon,Sud-Ouest,Africa,Africa,Standard,2003
+STR031,Retail Store 031,Spain,Galicia,,EU,Standard,2017
+STR032,Retail Store 032,Algeria,Djelfa,Africa,Africa,Outlet,2009
+STR033,Retail Store 033,United Kingdom,England,NORTH,EU,Standard,2018
+STR034,Retail Store 034,Turkey,gaziantep,EMEA,EMEA,Flagship,2012
+STR035,Retail Store 035,Ireland,Dublin,North,EU,Standard,2013
+STR036,Retail Store 036,Australia,Australian Capital Territory,OCEANIA,APAC,Standard,2003
+STR037,Retail Store 037,South Sudan,Central Equatoria,Africa,Africa,Standard,2014
+STR038,Retail Store 038,Turkey,Kocaeli,EMEA,EMEA,Flagship,2005
+STR039,Retail Store 039,United States,Michigan,Central,us,Standard,2009
+STR040,retail store 040,MEXICO,Distrito Federal,North,LATAM,Flagship,2019
+STR041,Retail Store 041,india,Tamil Nadu,Central Asia,APAC,Outlet,2000
+STR042,Retail Store 042,Israel,Haifa,EMEA,EMEA,Standard,2024
+STR043,Retail Store 043,Israel,Central,EMEA,EMEA,Standard,2000
+STR044,Retail Store 044, United States ,Michigan,Central,US,Flagship,2009
+STR045,Retail Store 045,United States,Texas, Central ,US,Outlet,2017
+STR046,Retail Store 046,Sierra Leone,Southern,Africa,Africa,Standard,2019
+STR047,Retail Store 047,Turkey,Igdir,EMEA,EMEA,Standard,2019
+STR048,Retail Store 048,Mexico,Durango,North, LATAM ,Flagship,2019
+STR049,Retail Store 049,Vietnam,T?NH C?N TH?,Southeast Asia,APAC,Standard,2019
+STR050,Retail Store 050,Canada,Alberta,Canada, Canada ,Standard,2021

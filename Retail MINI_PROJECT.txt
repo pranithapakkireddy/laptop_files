@@ -1,0 +1,97 @@
+Retail MINI_PROJECT 
+
+5 CSV files -- customer.csv(5000)  pk-customer_id
+               products.csv(500)      product_id
+               stores.csv(50)         store_id
+               orders.csv(50,050)     order_id
+               order_items.csv(1,21,080) order_item_id
+             total 1,76,680 records
+
+
+archi - 5 source files-->bronze(raw)-->silver(transformed)-->gold(business analytics)--> reports
+
+
+db-RETAIL_MEDALLION_DB
+3schemas - BRONZE,SILVER,GOLD
+
+create file format -csv - delimiter-, sh=1,nullif,emptyfieldasnull  --to load source data consistently
+internal stage retail_csv_stage with file format --stored files ready for loading
+
+copy into from stage 
+
+checks for cleaning--duplicate orders (50), missing customer emails(90), order_item invalid quantities(multiple(-1))220, invalid sales amount,invalid dates
+
+try_to_number - converts text to number  try_to_date =returns null when conversion fails instead of throwing an error
+
+--SILVER LAYER--
+
+->CUSTOMERS(4925)- non empty customer_id,name, valid age- 18-100 valid signup date 
+
+from bronze upper-id,gender,segment,loyalty
+initcap-name,country
+nullif-email
+trytonum-age
+coalesce-signup date returns first non null value (if none,null)
+filter remove rows without customer_id,name
+age bw 18-100
+signup date is valid
+
+qualify-filters the results after window function(where does it before)
+
+->PRODUCTS(482)
+upper-prod_id,active_flag
+trim-name
+init-category
+nullif-category,sub_category,brand
+try_to_decimal-unit_cost,list_price
+filter remove no prod_id,name
+unit cost must be >=0
+list price>0
+
+->STORES(48)
+upper-id,name
+nullif-country,state,region,market,storetype
+region-upper(APAC,EU) country not required
+try_to_number=opened year
+filter
+no storeid,name,opened_year
+
+->ORDERS
+
+upper-ordered,customerid,storeid
+try_to_date-order_date,ship_date
+nullif- orderstatus,ship_mode,payment_method,order_priority
+decimal-order_total,total_profit
+filter
+no ordered,custid,storeid,order_date ,profit
+order_total>=0 
+
+->ORDER_ITEM
+
+one order can have multiple order items
+upper- order_item_id, order_id,prod_id
+nullif- prod_id
+try_to_num-quantity
+try_to_decimal- fin values like discont,unit price,sales_amt,profit(let it have -ve as there can be loss)
+filter
+no orderid,orderitem_id,prod_id
+quantity>0
+quantity-whole number trunc()
+unit_price>=0
+sales_amount>=0
+
+--GOLD LAYER
+daily_sales_summary = daily revenue & number of orders sum,count,groupby
+prod_sales_summay =revenue & quantity sold by product (which product generates highest sales)
+-
+stores_sales_summary 
+which stores & regions generate highest revenue
+
+tables -orders,stores 
+
+
+
+
+
+
+ 
